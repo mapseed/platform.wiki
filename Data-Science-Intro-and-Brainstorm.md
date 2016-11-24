@@ -14,7 +14,7 @@ As for our data, it basically falls into 2 categories - person-generated and mac
 
 Here is a brief description about our data, and some brainstorms in implementing DS solutions:
 
- * person-generated data:
+ * **person-generated data:**
 
  This data is submitted to us by residents, stakeholders, and community groups. Here is an example of community reports around the Duwamish watershed: https://api.heyduwamish.org/api/v2/smartercleanup/datasets/duwamish/places?format=json
 
@@ -36,7 +36,7 @@ Here is a brief description about our data, and some brainstorms in implementing
  shallow dive: https://en.wikipedia.org/wiki/Grammatical_mood
  off the shelf library for detecting verb mood (and doesn't require training): http://www.clips.ua.ac.be/pages/pattern-en#modality
 
- * Machine-generated data:
+ * **Machine-generated data:**
 
  We are using CartoDB to serve most of this data, which you can explore here:
 
