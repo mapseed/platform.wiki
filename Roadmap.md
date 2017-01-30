@@ -1,7 +1,5 @@
 `Note: this page is under heavy construction!`
 
-# Roadmap
-
 We are currently on Version 0.7.0
 
 ## 0.8
