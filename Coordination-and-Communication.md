@@ -1,11 +1,9 @@
-# Coordination and Communication
-
-## Chat
+# Chat
 We primarily use our [ChatGrape channel](https://smartercleanup.chatgrape.com) for day-to-day communication. Ask for an invite if you want to join.
 
 There is a freenode channel, which is advertised on the repo page but is inactive.
 
-## Documentation & Planning
+# Documentation & Planning
 There are three places where documentation and planning live:
 - the [GitHub wiki](), which has been sporadically updated in recent months
 - the [SmarterCleanup wiki](http://wiki.smartercleanup.org/doku.php?id=start), which was used in the past
