@@ -1,0 +1,1 @@
+Each Mapseed flavor contains a `config.yml` file that is used to configure application behavior. There are many config options, and this section of the wiki is intended to be a (work in progress) catalog of config options,
