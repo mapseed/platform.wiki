@@ -3,7 +3,7 @@ Each Mapseed flavor contains a `config.yml` file that is used to configure appli
 ### Story mode configuration
 The `story` section of the `config.yml` file configures the behavior of a flavor's story mode. You can control which points on your map appear in a story, the zoom and pan of the map for individual story points, whether the spotlight overlay appears, etc.
 
-Here is an example of a full story configuration with all options in use:
+Here is an example of a full story configuration with all options in use. See below for explanations of all configuration options.
 
 ```
 story:
@@ -17,15 +17,30 @@ story:
     order: 
       - url: street-paving
         spotlight: false
+        visible_layers:
+          - streets
+        basemap: dark
       - url: report/214
         zoom: 10
         panTo:
           lat: -122.24877834320068
           lng: 47.731328313742345
-      - url: kenmore-channel
-        spotlight: false
       - url: park-improvements
         spotlight: false
         sidebar_icon_url: /static/css/images/markers/map-pin-marker.png
 
 ```
+| Property  | Description |
+| ------------- | ------------- |
+| `tagline`  | A string that appears in the story control bar at the bottom of a place detail view.  |
+| `default_zoom`  | A map zoom level that will be used for all story points unless a story points defines its own zoom level.  |
+| `default_basemap` | The basemap that will be used for all story points unless a story points defines its own basemap.  |
+| `default_visible_layers` | An array of layers names that will be shown for all story points unless a story points defines its own list of visible layers.  |
+| `order` | An array of urls and optional configuration details that defines the content in a story.  |
+| `url` | Required. The url of a story point.  |
+| `spotlight` | Optional. A boolean value indicating whether or not to display the map spotlight overlay. Defaults to `true`.  |
+| `visible_layers` | Optional. An array of layers names that will be shown for this story point. Completely overrides `default_visible_layers`.  |
+| `basemap` | Optional. The basemap that will be shown for this story point. Overrides `default_basemap`.  |
+| `zoom` | Optional. The map zoom level that will be used for this story point. Overrides `default_zoom`.  |
+| `panTo` | Optional. An object of `lat` and `lng` coordinates to use as the map centerpoint for this story item. Overrides the centerpoint of the underlying geometry.  |
+| `sidebar_icon_url` | Optional. The path to an icon image to use for this story point in the sidebar. If not supplied, the sidebar icon used will be derived from the `place` section of the config.  |
