@@ -1,9 +1,25 @@
 Each Mapseed flavor contains a `config.yml` file that is used to configure application behavior. There are many config options, and this section of the wiki is intended to be a (work in progress) catalog of those options and how to use them.
 
-### Story mode configuration
-The `story` section of the `config.yml` file configures the behavior of a flavor's story mode. You can control which points on your map appear in a story, the zoom and pan of the map for individual story points, whether the spotlight overlay appears, etc.
 
-Here is an example of a full story configuration with all options in use. See below for explanations of all configuration options.
+### Map configuration
+...
+
+### Dynamic form configuration
+...
+
+### Right-clinging sidebar configuration
+...
+
+### Leaflet sidebar configuration
+...
+
+### Layer style rules configuration
+...
+
+### Story mode configuration
+The `story` section of the `config.yml` file configures the behavior of a flavor's story mode. You can control which points on your map appear in a story, which zoom level and centerpoint are used for individual story points, whether the spotlight overlay appears when visiting a story point, and so forth.
+
+Below is an example of a typical story configuration, followed by an explanation of all configurations options used:
 
 ```
 story:
