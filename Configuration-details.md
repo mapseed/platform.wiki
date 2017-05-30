@@ -46,13 +46,20 @@ story:
         sidebar_icon_url: /static/css/images/markers/map-pin-marker.png
 
 ```
+#### Story configuration options
 | Property  | Description |
 | ------------- | ------------- |
 | `tagline`  | A string that appears in the story control bar at the bottom of a place detail view.  |
 | `default_zoom`  | A map zoom level that will be used for all story points unless a story points defines its own zoom level.  |
 | `default_basemap` | The basemap that will be used for all story points unless a story points defines its own basemap.  |
-| `default_visible_layers` | An array of layers names that will be shown for all story points unless a story points defines its own list of visible layers.  |
-| `order` | An array of urls and optional configuration details that defines the content in a story.  |
+| `default_visible_layers` | An array of map layers that will be shown for all story points unless a story point defines its own array of visible layers.  |
+| `order` | An array of urls and optional configuration details that defines the in-order content of a story.  |
+
+#### Story item configuration options
+*NOTE: these options appear in array entries under the `order` property, described above.*
+
+| Property  | Description |
+| ------------- | ------------- |
 | `url` | Required. The url of a story point.  |
 | `spotlight` | Optional. A boolean value indicating whether or not to display the map spotlight overlay. Defaults to `true`.  |
 | `visible_layers` | Optional. An array of layers names that will be shown for this story point. Completely overrides `default_visible_layers`.  |
