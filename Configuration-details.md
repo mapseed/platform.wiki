@@ -16,10 +16,10 @@ Each Mapseed flavor contains a `config.yml` file that is used to configure appli
 ### Layer style rules configuration
 Layer style rules, found under the `place_types` section of the config, control how icons, polygons, and linestrings appear on the map. Style rules define conditions (such as a map zoom level) and associate style rules with those conditions.
 
-Below is an example of a typical style rule. The top-level key, `featured_place`, is the name of the `location_type` to which the following rules apply:
+Below is an example of a typical style rule. The top-level key, (`construction` and `featured` in the example below), should match the name of the `location_type` to which the affiliated rules apply:
 
 ```
-featured_place:
+construction:
     rules:
       - condition: 'this.layer.focused === true'
         icon:
@@ -35,12 +35,23 @@ featured_place:
           iconUrl: /static/css/images/markers/marker-construction.png
           iconSize: [30, 30]
           iconAnchor: [15, 15]
+
+featured:
+    rules:
+      - condition: 'this.geometry.type == "LineString"'
+        style:
+          color: "this.style.color"
+          opacity: "this.style.opacity"
+          weight: "this.style.weight"
 ```
+Style rules are evaluated each time the map zoom level changes, and once for each piece of geometry on the map. When style rules are evaluated, each condition listed under the `rules` section is evaluated, in order, until a condition returns `true`. Once a condition returns `true`, the style rule for that condition is used. If no condition returns `true`, then the affiliated geometry will not appear on the map under the current conditions.
+
 #### Style rule configuration options
 | Property  | Description |
 | ------------- | ------------- |
 | `condition`  | A string containing a javascript expression which can be evaluated for true/false status. When writing style rule expressions, you can incorporate any of a model's properties using the `this.` syntax. Additionally, you can incorporate the map's current zoom level with `this.map.zoom`, and whether a given layer is currently focused by using `this.layer.focused`. |
-| `icon`  | An object containing settings for the icon affiliated with Marker geometry. Any of an icon's properties can be set: `iconUrl`, `iconSize`, `iconAnchor`, `shadowSize`, and `shadowAnchor`. See [here](http://leafletjs.com/reference-1.1.0.html#icon) for full documentation. |
+| `icon`  | (For [Marker geometry](http://leafletjs.com/reference-1.1.0.html#marker)). An object containing settings for the icon affiliated with this Marker geometry. Any of an icon's properties can be set. See [here](http://leafletjs.com/reference-1.1.0.html#icon) for full documentation. |
+| `style`  | (For [GeoJSON polygon and linestring geometry](http://leafletjs.com/reference-1.1.0.html#geojson)). An object containing path options for this GeoJSON geometry. Any GeoJSON path properties can be set. See [here](http://leafletjs.com/reference-1.1.0.html#path-option) for full documentation. |
 
 
 ### Story mode configuration
