@@ -14,7 +14,34 @@ Each Mapseed flavor contains a `config.yml` file that is used to configure appli
 ...
 
 ### Layer style rules configuration
-...
+Layer style rules, found under the `place_types` section of the config, control how icons, polygons, and linestrings appear on the map. Style rules define conditions (such as a map zoom level) and associate style rules with those conditions.
+
+Below is an example of a typical style rule. The top-level key, `featured_place`, is the name of the `location_type` to which the following rules apply:
+
+```
+featured_place:
+    rules:
+      - condition: 'this.layer.focused === true'
+        icon:
+          iconSize: [50, 50]
+          iconAnchor: [25, 25]
+      - condition: 'this.map.zoom < 15'
+        icon:
+          iconUrl: /static/css/images/markers/marker-construction-dot.png
+          iconSize: [10, 10]
+          iconAnchor: [0, 0]
+      - condition: 'this.map.zoom <= 18'
+        icon:
+          iconUrl: /static/css/images/markers/marker-construction.png
+          iconSize: [30, 30]
+          iconAnchor: [15, 15]
+```
+#### Style rule configuration options
+| Property  | Description |
+| ------------- | ------------- |
+| `condition`  | A string containing a javascript expression which can be evaluated for true/false status. When writing style rule expressions, you can incorporate any of a model's properties using the `this.` syntax. Additionally, you can incorporate the map's current zoom level with `this.map.zoom`, and whether a given layer is currently focused by using `this.layer.focused`. |
+| `icon`  | An object containing settings for the icon affiliated with Marker geometry. Any of an icon's properties can be set: `iconUrl`, `iconSize`, `iconAnchor`, `shadowSize`, and `shadowAnchor`. See [here](http://leafletjs.com/reference-1.1.0.html#icon) for full documentation. |
+
 
 ### Story mode configuration
 The `story` section of the `config.yml` file configures the behavior of a flavor's story mode. You can control which points on your map appear in a story, which zoom level and centerpoint are used for individual story points, whether the spotlight overlay appears when visiting a story point, and so forth.
