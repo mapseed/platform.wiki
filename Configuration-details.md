@@ -5,7 +5,71 @@ Each Mapseed flavor contains a `config.yml` file that is used to configure appli
 ...
 
 ### Dynamic form configuration
-...
+The dynamic form allows users to create new pieces of geometry on the map. The form supports numerous input types and options, described in this section. Below is an example of a dynamic form configuration, found under the `place` section of the config:
+
+```
+place:
+  adding_supported: true
+  add_button_label: _(Add Report)
+  show_list_button_label: _(See All Reports)
+  show_map_button_label: _(Show the Map)
+  action_text: _(added)
+  anonymous_name: _(Someone)
+  submit_button_label: _(Put it on the map!)
+```
+| Property  | Description |
+| ------------- | ------------- |
+| `adding_supported`  | A boolean which controls whether or not the dynamic form is available to map users. |
+| `add_button_label`  | The message that appears on the button which opens the dynamic form. |
+| `show_list_button_label`  | The message that appears on the button which opens the list view. |
+| `show_map_button_label`  | The message that appears on the button which opens the map form. |
+| `action_text`  | The phrase incorporated into place detail views which describes the action taken to create a new place. |
+| `anonymous_name`  | The name given to anonymous submitters in action text. |
+| `submit_button_label`  | The message that appears on the button which submits data from the dynamic form and creates a new place on the map. |
+
+#### Dynamic form category configuration
+Individual dynamic form categories are configured under the `place_detail` section, found under the `place` section of the config. `place_detail` is an array of category configuration information, with an entry for each `location_type` that is configured to appear on the map:
+
+```
+place_detail:
+  - category: featured_place
+    admin_only: true
+    includeOnForm: true
+    showMetadata: false
+    suppressAttachments: true
+    horizontal_rule: true
+    name: location_type
+    dataset: duwamishfeatured
+    icon_url: /static/css/images/markers/marker-star.png
+    value: featured_place
+    label: _(Featured Place)
+    fields:
+      - name: published
+        type: publishControl
+      - name: geometry
+        type: geometryToolbar
+        content:
+          - url: /static/css/images/markers/marker-bike.png
+          - url: /static/css/images/markers/marker-construction.png
+          - url: /static/css/images/markers/marker-foodforest.png
+      - name: title
+        type: text
+        prompt: _(Title of this featured site:)
+        display_prompt: _( )
+        placeholder: _(Enter title...)
+        optional: false
+      - name: description
+        type: richTextarea 
+        prompt: _(Description:)
+        display_prompt: _( )
+        placeholder: _( )
+      - name: url-title
+        type: url-title
+        prompt: _(Choose a custom URL for this place:)
+        placeholder: "my-new-featured-place"
+        optional: true
+```
+
 
 ### Right-clinging sidebar configuration
 ...
