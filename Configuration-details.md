@@ -16,6 +16,7 @@ place:
   action_text: _(added)
   anonymous_name: _(Someone)
   submit_button_label: _(Put it on the map!)
+  place_detail: ...
 ```
 | Property  | Description |
 | ------------- | ------------- |
@@ -26,10 +27,10 @@ place:
 | `action_text`  | The phrase incorporated into place detail views which describes the action taken to create a new place. |
 | `anonymous_name`  | The name given to anonymous submitters in action text. |
 | `submit_button_label`  | The message that appears on the button which submits data from the dynamic form and creates a new place on the map. |
+| `place_detail`  | An array containing field configuration information for all location_types on the map. See below for details. |
 
-#### Dynamic form category configuration
-Individual dynamic form categories are configured under the `place_detail` section, found under the `place` section of the config. `place_detail` is an array of category configuration information, with an entry for each `location_type` that is configured to appear on the map:
-
+#### Dynamic form `location_type` configuration
+All map `location_type`s require configuration in the `place_detail` section of the config. This is true whether or not a given `location_type` appears as a category on the dynamic form. Below is an example of a `location_type` configuration:
 ```
 place_detail:
   - category: featured_place
@@ -68,8 +69,46 @@ place_detail:
         prompt: _(Choose a custom URL for this place:)
         placeholder: "my-new-featured-place"
         optional: true
+  - category: idea
+    includeOnForm: true
+    name: location_type
+    dataset: duwamish
+    icon_url: /static/css/images/markers/marker-idea.png
+    value: idea
+    label: _(Idea)
+    fields:
+      - name: title
+        type: text
+        prompt: _(Title of your idea:)
+        placeholder: _(Enter title...)
+        display_prompt: _(Title:)
+        optional: false
+      - name: description
+        type: textarea
+        prompt: _(Describe your idea below:)
+        display_prompt: "_(Here's my idea:)"
+        placeholder: _(Description...)
+        optional: false
+      - name: submitter_name
+        type: text
+        prompt: _(Your name)
+        placeholder: _(Name)
+        optional: true
 ```
 
+| Property  | Description |
+| ------------- | ------------- |
+| `category`  | This is equivalent to `location_type`, and the name supplied here should match top-level names used in the layer style section of the config. |
+| `includeOnForm`  | Defaults to `true`. A boolean which controls whether or not this `location_type` appears as a category option on the dynamic form. If set to `true`, users will be able to add instances of this `location_type` via the form. |
+| `admin_only`  | Defaults to `false`. A boolean which controls whether this `location_type` appears only for logged-in administrators. If set to `true`, and assuming `includeOnForm` is also set to `true`, the dynamic form category for this `location_type` will only be accessible to logged-in administrator. See [here](https://github.com/mapseed/platform#using-the-in-app-editor) for a description of how to grant administrator status to users. |
+| `showMetadata`  | Defaults to `true`. A boolean which controls whether a place detail view's metadata block (containing the avatar and place creation information) appears. |
+| `suppressAttachments`  | Defaults to `false`. A boolean which controls whether or not attached images appear above field information in place detail views. Useful if a form category allows image attachments via the rich text editor, in which case `suppressAttachments` should be set to `true` to prevent duplicate attachments from being rendered. |
+| `name`  | This should always be set to the string `location_type`. **TODO: needs further explanation** |
+| `dataset`  | The name of the dataset to which data from this category writes. |
+| `icon_url`  | The relative path to an icon image to display with to this category's dynamic form button. |
+| `value`  | An internal name for this category. **TODO:** is this redundant? Does it always just match `category`? |
+| `label`  | The name for this category that appears on the dynamic form. |
+| `fields`  | An array of configuration information for all the form fields that appear under a given category. See below for information on field types. |
 
 ### Right-clinging sidebar configuration
 ...
