@@ -1,6 +1,6 @@
 # Welcome to Mapseed
 
-Our goal is to create a simple and beautiful platform for communities to collect information and share geographic stories.
+Our goal is to create simple, beautiful, open source platform for communities to collect information and share geographic stories.
 
 ## Critical Path
 
