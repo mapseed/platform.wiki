@@ -10,6 +10,7 @@ The dynamic form allows users to create new pieces of geometry on the map. The f
 ```
 place:
   adding_supported: true
+  default_basemap: satellite
   add_button_label: _(Add Report)
   show_list_button_label: _(See All Reports)
   show_map_button_label: _(Show the Map)
@@ -21,6 +22,7 @@ place:
 | Property  | Description |
 | ------------- | ------------- |
 | `adding_supported`  | A boolean which controls whether or not the dynamic form is available to map users. |
+| `default_basemap`   | Optional. The name of a basemap layer which will automatically become active when the reporting form is open.
 | `add_button_label`  | The message that appears on the button which opens the dynamic form. |
 | `show_list_button_label`  | The message that appears on the button which opens the list view. |
 | `show_map_button_label`  | The message that appears on the button which opens the map form. |
