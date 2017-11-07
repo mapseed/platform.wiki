@@ -4,8 +4,7 @@
 We are going to load in 2 NYRP projects into a Mapseed instance and include a custom survey for community comments
 
 ## Problem/Challenge
-Finding appropriate data sets
-Customizing Mapseed
+Community engagement is time and resource intensive
 
 ## Users
 NYRP, potentially Decide Madrid
