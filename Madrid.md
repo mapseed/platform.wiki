@@ -1,1 +1,1 @@
-# Welcome to our docs from Medialab Prado in Madrid!
+# Medialab Prado in Madrid!
