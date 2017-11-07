@@ -1,15 +1,2 @@
-## Project Summary
-
-{{ here }}
-
-## Problem / Challenge
-
-{{ here }}
-
-## Users
-
-{{ here }}
-
-## Features
-
-{{ here }}
+[features](features)
+[roadmap](roadmap)
