@@ -1,5 +1,5 @@
 # Chat
-We primarily use our [ChatGrape channel](https://smartercleanup.chatgrape.com) for day-to-day communication. Ask for an invite if you want to join.
+We primarily use our [Gitter channel](https://gitter.im/mapseed/Lobby) for day-to-day communication. Ask for an invite if you want to join our private developers channel.
 
 There is a freenode channel, which is advertised on the repo page but is inactive.
 
