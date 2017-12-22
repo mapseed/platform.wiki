@@ -1,3 +1,38 @@
+## 2017-12-21
+Work in progress:
+- Trevor: Still working on the PlaceFormView port to React, but very close to done now. Once done with that, he is planning to move onto other components. Others may also help with other components once we have a pattern to follow.
+- Luke: Working on the Django upgrade.
+- Zeb: Starting work on [localizing on the client side](https://github.com/mapseed/platform/issues/688), which will help with porting components over to React. There are some complications, e.g. a very inconsistent current state of Mapseed localization and at least a few lost translations.
+
+"God Mode" Architecture
+- What architecture would facilitate the best customer experience with "god mode"?
+- Talked about [this document](https://github.com/mapseed/discuss/blob/master/mapseed-architecture.md) from a while back which addresses the problem, discussed what we might change with new knowledge and business model
+- Data storage of map configuration: in a relational database or not?
+- We mostly agreed that the source code of "God Mode" should be separate from the [api source](https://github.com/mapseed/api/)
+
+"God Mode" Design
+- What interface makes the most sense for "god mode"?
+- Drag and drop, editing right in the map vs. editing in a separate interface
+- Highlighted in detail the challenges of designing a story editor
+  - If drag-and-drop, editing UI has to adapt to custom viewing UI (for instance, no story progress indicator, just back and forward buttons)
+  - Selecting what location the map jumps to is hard to do in a tactile way
+
+Organization
+- Have a design meeting on the above design problem: each do individual sketches on pen and paper and compare/contrast/evaluate
+  - We need a system to hold our design sketches and to continue the design process on; maybe just a git repo?
+  - Make a community-editable agenda for the design meeting
+- We lack resources for tackling difficult design problems; it would be ideal to have some design leadership
+  - We could use our network to find some experienced designers
+  - It would be nice to have a website/some public-facing stuff so we can pitch ourselves to potential designers
+  - Designer onboarding could be worth improving
+- Mentorship/Governance
+  - We could use mentors or a board of directors to help strategize on hard problems
+- Planning
+  - Clearer timelines for when we'll have things done
+  - We need to make sure everyone knows what they can do to help the most
+    - Group understanding of what's most important/highest priority
+    - Communicate progress and delegate tasks
+
 ## 2017-12-15
 
 React port
