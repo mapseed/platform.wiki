@@ -1,7 +1,13 @@
 ## Next Meeting Agenda
 
+Our Design Pipeline: What Does it Look Like?
+- Discuss rationale, goals, and process for moving our design forward given our resources (15-20 mins)
+- Brainstorm orgs/people who might be able to connect us to design talent, and how we might reach out (5-10 mins)
+
 "God Mode" Design
-- Add items here
+- State our design problem: Who are we serving, and what problem(s) of theirs are we trying to design for? (5-10 mins)
+- Circulate individual God Mode sketches/designs among team and discuss initial reactions (20-30 mins)
+- Formulate next steps
 
 ## 2017-12-21
 Work in progress:
