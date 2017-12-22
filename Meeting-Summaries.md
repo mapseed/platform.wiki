@@ -1,4 +1,4 @@
-## Next Meeting (Date TBD) Agenda
+## Next Meeting Agenda
 - Add items here
 
 ## 2017-12-21
