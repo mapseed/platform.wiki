@@ -2,6 +2,10 @@
 
 Our Design Pipeline: What Does it Look Like?
 - Discuss rationale, goals, and process for moving our design forward given our resources (15-20 mins)
+   - Some design process resources:
+   - [Google Design Sprint kit](https://designsprintkit.withgoogle.com/methods/)
+   - [Google Design Sprint overview video](https://www.youtube.com/watch?time_continue=240&v=qvdO0G4uQgc)
+   - [ID Foundation design thinking process](https://www.youtube.com/watch?time_continue=240&v=qvdO0G4uQgc)
 - Brainstorm orgs/people who might be able to connect us to design talent, and how we might reach out (5-10 mins)
 
 "God Mode" Design
