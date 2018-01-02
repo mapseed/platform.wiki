@@ -7,7 +7,6 @@ Our Design Pipeline: What Does it Look Like?
    - [Google Design Sprint overview video](https://www.youtube.com/watch?time_continue=240&v=qvdO0G4uQgc)
    - [ID Foundation design thinking process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
 - Brainstorm orgs/people who might be able to connect us to design talent, and how we might reach out (5-10 mins)
-- Design warm-up: Review visual design changes to the new React-based dynamic form (5 mins)
 
 "God Mode" Design
 - State our design problem: Who are we serving, and what problem(s) of theirs are we trying to design for? (5-10 mins)
