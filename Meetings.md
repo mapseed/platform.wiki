@@ -1,4 +1,4 @@
-## Next Meeting Agenda
+## Next Meeting Agenda: 2018-01-11
 
 Our Design Pipeline: What Does it Look Like?
 - Discuss rationale, goals, and process for moving our design forward given our resources (15-20 mins)
