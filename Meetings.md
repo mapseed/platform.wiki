@@ -13,6 +13,8 @@ Our Design Pipeline: What Does it Look Like?
 - Circulate individual God Mode sketches/designs among team and discuss initial reactions (20-30 mins)
 - Formulate next steps
 
+## 2018-01-04
+
 ## 2017-12-21
 Work in progress:
 - Trevor: Still working on the PlaceFormView port to React, but very close to done now. Once done with that, he is planning to move onto other components. Others may also help with other components once we have a pattern to follow.
