@@ -13,6 +13,47 @@ Our Design Pipeline: What Does it Look Like?
 - Circulate individual God Mode sketches/designs among team and discuss initial reactions (20-30 mins)
 - Formulate next steps
 
+## 2018-01-11
+
+Design Pipeline
+- A process for systematically forming design consensus as a group
+- Necessary because none of us are design experts; we need the "wisdom of the crowd"
+- Basic process
+  - Select and prioritize features
+    - Some questions about how best to do this: for instance, bottom-up (starting specific) or top-down (starting with almost a mission statement)?
+  - Do research on existing implementations of the same or similar features
+    - For some things, there won't be exact carbon copies already out there. We need to map the general landscape, compare existing tools with each other, and think about the reasoning behind their differences. Once we've understood that, we'll be well on our way to deciding on what Mapseed should do.
+  - Everyone sketches and brainstorms designs (divergent thinking)
+  - Discuss, compare, and evaluate (convergent thinking)
+  - Assign a single person to turn the broadly-agreed-upon low-fidelity mockup into a mockup with enough fidelity that the developer can start work
+- We'll need to continue to discuss this process
+
+God Mode Design
+- Compared sketches
+- Discussed pros and cons of WYSIWYG
+  - Pros
+    - Immediate feedback
+    - Unified UX
+    - Fun
+  - Cons
+    - Not as flexible in different situations (e.g. different story themes)
+    - Can be hard to fit into existing UI
+    - "Bootstrapping" concerns and making clear what is editor and what is map
+- Discussed stories (because that was the example we sketched)
+  - Are stories made up of map-maker-generated or community-generated content?
+    - We think probably both
+    - Should user-submitted places themselves be put into stories, or just referenced from stories?
+      - We mostly think the latter; places can stand on their own and can be in multiple different stories
+      - You could think of a place as an "embed" just like a YouTube video or similar
+  - Are stories flexible enough to cover curation and filtering tasks?
+    - For instance, showing only funded places on participatory budgeting maps; you'd probably want that in the legend like a data layer. It has no order or narrative.
+    - Is curation and filtering of user-generated content necessary?
+
+Documentation Site
+- Integration with new landing site
+- Automatic deploy from GitHub?
+- Should collect content from wiki, doku, etc.
+
 ## 2018-01-04
 
 ## 2017-12-21
