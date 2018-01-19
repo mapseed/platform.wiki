@@ -16,6 +16,7 @@ God Mode Design
 - Specific Org Scenarios
   - "Compare two environmental planning scenarios" -> gather feedback, vote on options, etc.
   - "Brainstorm ideas for spending public money" -> collect ideas, sort and organize responses, vote on winner, etc.
+  - "Publicize mission-driven work" -> advance our cause, inspire constituents, etc.
   - "See what your neighbors are up to" -> build community, etc.
   - Others... ?
 - Story Mode Workflow
