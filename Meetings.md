@@ -13,7 +13,7 @@ God Mode Design
 - Users
   - We expect a typical Mapseed instance would need to be "primed" by someone with strong organizational/mission ties to be effective
   - Templates might help with this, but the ability to customize and tweak stories is important
-- Specific Org Scenarios
+- Specific Customer Scenarios
   - "Compare two environmental planning scenarios" -> gather feedback, vote on options, etc.
   - "Brainstorm ideas for spending public money" -> collect ideas, sort and organize responses, vote on winner, etc.
   - "Publicize mission-driven work" -> advance our cause, inspire constituents, etc.
