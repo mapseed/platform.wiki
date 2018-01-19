@@ -10,6 +10,16 @@ God Mode Design
   - Limit features, define constraints
   - Establishing data model is key
     - UI can be iterated, data model has strong lock-in
+- Users
+  - We expect a typical Mapseed instance would need to be "primed" by someone with strong organizational/mission ties to be effective
+  - Templates might help with this, but the ability to customize and tweak stories is important
+- Specific Org Scenarios
+  - "Compare two environmental planning scenarios" -> gather feedback, vote on options, etc.
+  - "Brainstorm ideas for spending public money" -> collect ideas, sort and organize responses, vote on winner, etc.
+  - "See what your neighbors are up to" -> build community, etc.
+  - Others... ?
+- Story Mode Workflow
+  - Stories might inspire data gathering, or data gathering might provide fodder for story creation, or both
 
 ## Next Meeting Agenda: 2018-01-18
 
