@@ -1,3 +1,16 @@
+## 2018-01-18
+God Mode Design
+- Vocabulary
+  - Block, container, action
+    - Containers handle layout
+    - Blocks are the content and data
+    - Actions "bring to life"
+  - A basic vocab facilitates flexibility
+- Scope
+  - Limit features, define constraints
+  - Establishing data model is key
+    - UI can be iterated, data model has strong lock-in
+
 ## Next Meeting Agenda: 2018-01-18
 
 Our Design Pipeline: What Does it Look Like?
