@@ -5,6 +5,7 @@ Our goal is to create a simple, beautiful, open source platform for communities 
 Mapseed will be:
 * Easy to get started
 * Fun to create
+* Powered by open data
 * Quick to go live
 
 Here are some exciting [projects](http://www.mapseed.org/#portfoliowrap) that currently use Mapseed.
