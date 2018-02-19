@@ -7,7 +7,7 @@ Mapseed will be:
 * Fun to create
 * Quick to go live
 
-Here are some exciting [projects](projects) that use Mapseed.
+Here are some exciting [projects](http://www.mapseed.org/#portfoliowrap) that currently use Mapseed.
 
 See some of the [features](features) and join our [chat room](http://gitter.im/mapseed/Lobby) if you're interested in the project.
 
