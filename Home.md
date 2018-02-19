@@ -2,6 +2,11 @@
 
 Our goal is to create a simple, beautiful, open source platform for communities to collect information and share geographic stories.
 
+Mapseed will be:
+* Easy to get started
+* Fun to create
+* Quick to go live
+
 Here are some exciting [projects](projects) that use Mapseed.
 
 See some of the [features](features) and join our [chat room](http://gitter.im/mapseed/Lobby) if you're interested in the project.
