@@ -13,6 +13,6 @@ See some of the [features](features) and join our [chat room](http://gitter.im/m
 
 ## Critical Path
 
- * Infinite flavors
+ * [Infinite flavors](Infinite flavors)
  * God mode
  * Story templates
