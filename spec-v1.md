@@ -2,7 +2,7 @@
 
 `Note: this page is under heavy construction`
 
-Mapseed will be composed of a series of modular components that can be interchangeable for each map "flavor" that a user wants to deploy.
+Mapseed is a fun and tactile collection of modular components that can be interchangeable for each map "flavor" that a user wants to deploy.
 
 ## Primary Components
 
