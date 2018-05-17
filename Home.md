@@ -8,11 +8,11 @@ Our overarching philosophy is that Mapseed should be:
 * Powered by open data
 * Quick to go live
 
-Join us on our [roadmap](roadmap)
+Join us on our [roadmap](roadmap) to version 1.0! (Expected release September 2018)
 
 Here are some exciting [projects](http://www.mapseed.org/#portfoliowrap) that currently use Mapseed.
 
-See some of the [features](features) and join our [chat room](http://gitter.im/mapseed/Lobby) if you're interested in the project.
+Learn about some of the [features](features) and join our [chat room](http://gitter.im/mapseed/Lobby) if you're interested in helping out.  😀 
 
 ## Critical Path
 
