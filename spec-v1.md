@@ -12,6 +12,7 @@ Mapseed will be composed of a series of modular components that can be interchan
 * Content panel
 * Action button
 * Inspector window
+* Search
 * Footer
 
 ### Header
