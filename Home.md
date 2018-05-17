@@ -2,7 +2,7 @@
 
 Our goal is to create a simple, beautiful, open source platform for communities to collect information and share geographic stories.
 
-Mapseed will be:
+Our overarching philosophy is that Mapseed should be:
 * Easy to get started
 * Fun to create
 * Powered by open data
