@@ -14,6 +14,6 @@ We are currently on Version 0.7.0
 * ESRI integration with priority public datasets
 
 ## 1.0
-
+[Full spec](spec-v1)
  * Admin editor ready for community stakeholders and moderators
  * One click deployment - no server, no problem.
