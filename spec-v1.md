@@ -1,3 +1,39 @@
-*
-*
-*
+# Functional Spec for Mapseed 1.0
+
+`Note: this page is under heavy construction`
+
+Mapseed will be composed of a series of modular components that can be interchangeable for each map "flavor" that a user wants to deploy.
+
+## Primary Components
+
+* Header
+* Right Sidebar
+* Left Sidebar
+* Content panel
+* Action button
+* Inspector window
+* Footer
+
+### Header
+### Right Sidebar
+### Left Sidebar
+
+Default function: map layers
+
+--can be used for other purposes by a power user ?? perhaps in 1.5 or 2.0 ??
+
+### Content panel
+### Action button
+### Inspector window
+### Footer
+
+## Secondary Components
+
+* ??
+* ??
+
+## Future Components
+* Time slider
+* etc ??
+
+?? 1.5 or 2.0 ??
