@@ -13,6 +13,7 @@ Mapseed is a fun and tactile collection of modular components that can be interc
 * Action button
 * Inspector window
 * Search
+* Legend
 * Footer
 
 ### Header
