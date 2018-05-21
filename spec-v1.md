@@ -36,6 +36,7 @@ Default function: map layers
 
 ## Future Components
 * Time slider
+* Non-spatial visualizations, i.e. D3/three.js charts or Deck.gl / viz.gl 
 * etc ??
 
 ?? 1.5 or 2.0 ??
