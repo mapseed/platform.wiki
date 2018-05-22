@@ -35,6 +35,7 @@ Default function: map layers
 * ??
 
 ## Future Components
+* Comparison slider (4 way for opacity i.e. [mapjunction](http://mapjunction.com))
 * Time slider
 * Non-spatial visualizations, i.e. D3/three.js charts or Deck.gl / viz.gl 
 * etc ??
