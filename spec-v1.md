@@ -40,3 +40,6 @@ Default function: map layers
 * etc ??
 
 ?? 1.5 or 2.0 ??
+
+## Feature dump
+* Landing page control (mobile vs desktop)
