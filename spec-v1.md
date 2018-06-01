@@ -4,7 +4,7 @@
 
 Mapseed is a fun and tactile collection of modular components that can be interchangeable for each map "flavor" that a user wants to deploy.
 
-## Primary Components
+# Primary Components
 
 * Header
 * Right Sidebar
@@ -16,8 +16,17 @@ Mapseed is a fun and tactile collection of modular components that can be interc
 * Legend
 * Footer
 
-### Header
+## Header
+
+* Title / Logo
+* Pages
+* Sign in button
+* God mode toggle
+
 ### Right Sidebar
+
+* Story chapters
+
 ### Left Sidebar
 
 Default function: map layers
