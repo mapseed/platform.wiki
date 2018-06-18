@@ -43,6 +43,10 @@ Default function: map layers
 * ??
 * ??
 
+## Service Integrations
+
+* Instagram
+
 ## Future Components
 * Comparison slider (4 way for opacity i.e. [mapjunction](http://mapjunction.com))
 * Time slider
